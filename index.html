@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yvgeni Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-parchment scroll-smooth">
+
+<div id="root"></div>
+
+<script type="text/babel">
+
+const { useEffect } = React
+
+const App = () => {
+
+  useEffect(() => {
+    const elements = document.querySelectorAll('.fade-up')
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show')
+        }
+      })
+    }, { threshold: 0.2 })
+
+    elements.forEach(el => observer.observe(el))
+  }, [])
+
+  return (
+    <div className="min-h-screen">
+
+      <nav class="bg-moss/90 backdrop-blur-md text-[#5e6737] px-6 py-4 flex justify-between items-center shadow-lg sticky top-0 z-50 border-b border-parchment/10">
+
+    <h1 class="font-bold text-xl tracking-wide hover:scale-105 transition">
+        YL
+    </h1>
+
+    <div class="space-x-6 text-sm font-medium">
+
+        <a href="index.html" class="nav-link relative group">
+            Home
+            <span class="absolute left-0 bottom-[-4px] w-0 h-[2px] bg-terracotta group-hover:w-full transition-all"></span>
+        </a>
+
+        <a href="about.html" class="nav-link relative group">
+            About
+            <span class="absolute left-0 bottom-[-4px] w-0 h-[2px] bg-terracotta group-hover:w-full transition-all"></span>
+        </a>
+
+        <a href="works.html" class="nav-link relative group">
+            Works
+            <span class="absolute left-0 bottom-[-4px] w-0 h-[2px] bg-terracotta group-hover:w-full transition-all"></span>
+        </a>
+
+        <a href="contact.html" class="nav-link relative group">
+            Contact
+            <span class="absolute left-0 bottom-[-4px] w-0 h-[2px] bg-terracotta group-hover:w-full transition-all"></span>
+        </a>
+
+    </div>
+</nav>
+
+      <header className="flex flex-col items-center justify-center text-center py-24 bg-cover bg-center bg-no-repeat relative"
+        style={{ backgroundImage: "url('https://www.agoda.com/wp-content/uploads/2024/09/Featured-image-Mines-View-Park-Baguio-City-Philippines.jpg')" }}>
+        
+        <div className="absolute inset-0 bg-black opacity-40"></div>
+
+        <div className="relative z-10 text-parchment flex flex-col items-center fade-up">
+          <img 
+            src="src/ME.jpg"
+            className="w-32 h-32 rounded-full border-4 border-parchment shadow-lg mb-4 object-cover hover:scale-110 transition"
+            alt="Yvgeni Laberinto"
+          />
+          <h1 className="text-4xl md:text-5xl font-bold font-serif">Yvgeni Laberinto</h1>
+          <p className="mt-3 italic text-lg">IT Student | Web Developer</p>
+        </div>
+      </header>
+
+      <main className="max-w-4xl mx-auto px-6 py-12 space-y-10">
+
+        <section id="about" className="fade-up card-hover p-6 bg-white rounded-xl shadow border">
+          <h2 className="text-2xl text-terracotta font-serif mb-3">About Me</h2>
+          <p className="text-oak">
+            I build clean and functional web applications using React and Tailwind.
+          </p>
+        </section>
+
+        <section id="skills" className="fade-up card-hover p-6 bg-white rounded-xl shadow border">
+          <h2 className="text-2xl text-terracotta font-serif mb-3">Skills</h2>
+          
+          <div className="flex flex-wrap gap-2">
+            {["React","JavaScript","Tailwind"].map(skill => (
+              <span key={skill} className="px-4 py-1 rounded-full bg-harvest text-white hover:scale-110 transition">
+                {skill}
+              </span>
+            ))}
+          </div>
+        </section>
+
+        <section className="fade-up p-6 bg-white rounded-xl shadow border">
+          <h2 className="text-2xl text-terracotta font-serif mb-3">Projects</h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+            <div className="card-hover border rounded-lg overflow-hidden shadow">
+              <img src="src/Final.jpg" className="w-full" alt="Project"/>
+              <div className="p-3">
+                <p className="font-bold">Arduino Alarm</p>
+                <p className="text-sm text-gray-500">Coding and Wiring</p>
+              </div>
+            </div>
+
+            <div className="card-hover border rounded-lg overflow-hidden shadow">
+              <img src="src/First.jpg" className="w-full" alt="Project"/>
+              <div className="p-3">
+                <p className="font-bold">First Website Project</p>
+                <p className="text-sm text-gray-500">Basics</p>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+        <section id="contact" className="fade-up card-hover p-6 bg-white rounded-xl shadow border">
+          <h2 className="text-2xl text-terracotta font-serif mb-3">Contact</h2>
+
+          <input className="w-full p-2 border rounded mb-2 focus:ring-2 focus:ring-terracotta outline-none" placeholder="Email"/>
+          <textarea className="w-full p-2 border rounded mb-2 focus:ring-2 focus:ring-terracotta outline-none" placeholder="Message"></textarea>
+
+          <button className="bg-terracotta text-white px-4 py-2 rounded hover:bg-harvest hover:scale-105 transition">
+            Send
+          </button>
+        </section>
+
+      </main>
+
+      <footer className="text-center py-6 text-gray-500 border-t">
+        © 2026 Yvgeni Portfolio
+      </footer>
+
+    </div>
+  )
+}
+
+ReactDOM.createRoot(document.getElementById('root')).render(<App />)
+
+</script>
+
+</body>
+</html>

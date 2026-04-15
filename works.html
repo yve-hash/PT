@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Works | Yvgeni Laberinto</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .work-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .work-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 25px -5px rgba(111, 78, 55, 0.1), 0 10px 10px -5px rgba(111, 78, 55, 0.04);
+            z-index: 10;
+        }
+    </style>
+</head>
+
+<body class="bg-parchment text-oak p-4 md:p-12">
+
+    <main class="max-w-7xl mx-auto space-y-12 fade-up">
+
+        <nav class="bg-moss text-parchment px-6 py-4 flex justify-between items-center shadow-md sticky top-0 z-50">
+    <h1 class="font-bold text-xl">YL</h1>
+    <div class="space-x-4">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="works.html" class="nav-link">Works</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+</nav>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <div class="work-card card-hover border border-moss/20 rounded-xl overflow-hidden shadow-sm bg-white/60">
+                <div class="relative aspect-video group">
+                    <img src="src/First.jpg" class="w-full h-full object-cover"/>
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/70 to-transparent">
+                        <p class="text-white font-bold text-lg font-serif">Personal Portfolio</p>
+                    </div>
+                </div>
+
+                <div class="p-5 space-y-2 border-t border-moss/20">
+                    <p class="text-sm text-harvest font-medium">HTML | CSS</p>
+                    <p class="text-sm text-oak leading-relaxed">
+                        First portwebstie made.
+                    </p>
+                    <a href="src/First.jpg" target="_blank" class="inline-block pt-2 text-terracotta hover:text-harvest text-sm font-bold">View Full Image →</a>
+                </div>
+            </div>
+
+            <div class="work-card card-hover border border-moss/20 rounded-xl overflow-hidden shadow-sm bg-white/60">
+                <div class="relative aspect-video group">
+                    <img src="src/Index.jpg" class="w-full h-full object-cover"/>
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/70 to-transparent">
+                        <p class="text-white font-bold text-lg font-serif">Index code</p>
+                    </div>
+                </div>
+
+                <div class="p-5 space-y-2 border-t border-moss/20">
+                    <p class="text-sm text-harvest font-medium">HTML</p>
+                    <p class="text-sm text-oak leading-relaxed">
+                        Code of the first page.
+                    </p>
+                    <a href="src/Index.jpg" target="_blank" class="inline-block pt-2 text-terracotta hover:text-harvest text-sm font-bold">View Full Image →</a>
+                </div>
+            </div>
+
+            <div class="work-card card-hover border border-moss/20 rounded-xl overflow-hidden shadow-sm bg-white/60">
+                <div class="relative aspect-video group">
+                    <img src="src/Style.jpg" class="w-full h-full object-cover"/>
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/70 to-transparent">
+                        <p class="text-white font-bold text-lg font-serif">CSS</p>
+                    </div>
+                </div>
+
+                <div class="p-5 space-y-2 border-t border-moss/20">
+                    <p class="text-sm text-harvest font-medium">CSS</p>
+                    <p class="text-sm text-oak leading-relaxed">
+                        Style code of the website.
+                    </p>
+                    <a href="src/Style.jpg" target="_blank" class="inline-block pt-2 text-terracotta hover:text-harvest text-sm font-bold">View Full Image →</a>
+                </div>
+            </div>
+
+            <div class="work-card card-hover border border-moss/20 rounded-xl overflow-hidden shadow-sm bg-white/60">
+                <div class="relative aspect-video group">
+                    <img src="src/Arduino.JPG" class="w-full h-full object-cover"/>
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/70 to-transparent">
+                        <p class="text-white font-bold text-lg font-serif">Initial Wiring</p>
+                    </div>
+                </div>
+
+                <div class="p-5 space-y-2 border-t border-moss/20">
+                    <p class="text-sm text-harvest font-medium">Arduino</p>
+                    <p class="text-sm text-oak leading-relaxed">
+                        Mapping out the wires for the Arduino Alarm.
+                    </p>
+                    <a href="src/Arduino.jpg" target="_blank" class="inline-block pt-2 text-terracotta hover:text-harvest text-sm font-bold">View Full Image →</a>
+                </div>
+            </div>
+
+            <div class="work-card card-hover border border-moss/20 rounded-xl overflow-hidden shadow-sm bg-white/60">
+                <div class="relative aspect-video group">
+                    <img src="src/Working.jpg" class="w-full h-full object-cover"/>
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/70 to-transparent">
+                        <p class="text-white font-bold text-lg font-serif">Functioning Device</p>
+                    </div>
+                </div>
+
+                <div class="p-5 space-y-2 border-t border-moss/20">
+                    <p class="text-sm text-harvest font-medium">Arduino IDE</p>
+                    <p class="text-sm text-oak leading-relaxed">
+                        Alarm is now working with coding incorporated.
+                    </p>
+                    <a href="src/Working.jpg" target="_blank" class="inline-block pt-2 text-terracotta hover:text-harvest text-sm font-bold">View Full Image →</a>
+                </div>
+            </div>
+
+            <div class="work-card card-hover border border-moss/20 rounded-xl overflow-hidden shadow-sm bg-white/60">
+                <div class="relative aspect-video group">
+                    <img src="src/Final.jpg" class="w-full h-full object-cover"/>
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/70 to-transparent">
+                        <p class="text-white font-bold text-lg font-serif">Final Design</p>
+                    </div>
+                </div>
+
+                <div class="p-5 space-y-2 border-t border-moss/20">
+                    <p class="text-sm text-harvest font-medium">Arduino</p>
+                    <p class="text-sm text-oak leading-relaxed">
+                        The final constructed alarm.
+                    </p>
+                    <a href="src/Working.jpg" target="_blank" class="inline-block pt-2 text-terracotta hover:text-harvest text-sm font-bold">View Full Image →</a>
+                </div>
+            </div>
+
+            <div class="work-card card-hover border border-moss/20 rounded-xl overflow-hidden shadow-sm bg-white/60">
+                <div class="relative aspect-video group">
+                    <img src="src/Portfolio.png" class="w-full h-full object-cover"/>
+                    <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/70 to-transparent">
+                        <p class="text-white font-bold text-lg font-serif">Portfolio</p>
+                    </div>
+                </div>
+
+                <div class="p-5 space-y-2 border-t border-moss/20">
+                    <p class="text-sm text-harvest font-medium">HTML | CSS | Tailwind</p>
+                    <p class="text-sm text-oak leading-relaxed">
+                        New portfolio website coded.
+                    </p>
+                    <a href="https://github.com/yve-hash/PT" class="inline-block pt-2 text-terracotta hover:text-harvest text-sm font-bold">View Documentation →</a>
+                </div>
+            </div>
+
+        </div>
+
+        </div>
+
+        <nav class="flex justify-between items-center border-b border-moss/20 pb-6">
+            <h1 class="text-3xl font-serif text-moss">My Projects</h1>
+            <a href="index.html" class="text-terracotta hover:underline">← Back to Home</a>
+        </nav>
+        
+        <footer class="text-center pt-12 border-t border-moss/20">
+            <p>Interested in collaborating?</p>
+            <a href="mailto:yvgenilaberinto@gmail.com" class="text-terracotta font-bold hover:text-harvest">Get in touch</a>
+        </footer>
+
+    </main>
+
+    <!-- ✅ FIX: Animation trigger -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show')
+                }
+            })
+        }, { threshold: 0.2 })
+
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el))
+    </script>
+
+</body>
+</html>
